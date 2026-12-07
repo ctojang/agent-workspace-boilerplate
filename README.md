@@ -49,3 +49,17 @@ git init
 - 스킬은 한 번에 한 가지만 바꾸고, 평가 점수가 오를 때만 유지한다.
 - 병렬 결과는 하루 두 번 몰아서 검토한다.
 - 한도에 걸리면 먼저 묻는다. 에이전트가 한도를 기다리나, 나를 기다리나. 나를 기다린다면 답은 더 나은 브리프다.
+
+## 출처
+
+이 저장소는 Greg Isenberg의 글 "How to get dangerously good with AI agents"를 따라 만들었다.
+
+- 영어 원문: https://x.com/gregisenberg/status/2128546860163879229
+- 한국어 번역(Humbleman, "AI 에이전트를 무섭도록 잘 쓰는 법"): https://x.com/Cryptowombat125/status/2129576866520698981
+
+글의 일곱 파트와 셋업 지름길을 파일로 옮겼다. 항목별 대응은 [docs/GUIDE.md](docs/GUIDE.md)에 있다. 원문과 다른 점은 다음과 같다.
+
+- Grok Bot(클라우드 봇) 관련 내용은 뺐다.
+- 예시는 개발 작업으로 바꿨다.
+- 원문의 복사용 프롬프트는 `skills/`의 스킬로 만들었다.
+- 원문에 파일 이름이 없던 항목에는 파일을 새로 만들었다: `brain/annoyances.md`, `brain/routines.md`, `brain/tools.md`, `brain/inspiration/`, `logs/`.
